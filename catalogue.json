@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Libraries.dev",
+    "category": "AI interfaces",
+    "website": "https://libraries.dev",
+    "source": null
+  },
+  {
+    "name": "shadcn/ui",
+    "category": "Foundations",
+    "website": "https://ui.shadcn.com",
+    "source": "https://github.com/shadcn-ui/ui"
+  },
+  {
+    "name": "21st.dev",
+    "category": "Discovery",
+    "website": "https://21st.dev",
+    "source": null
+  },
+  {
+    "name": "Animate UI",
+    "category": "Motion",
+    "website": "https://animate-ui.com",
+    "source": "https://github.com/imskyleen/animate-ui"
+  },
+  {
+    "name": "Magic UI",
+    "category": "Templates",
+    "website": "https://magicui.design",
+    "source": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Aceternity UI",
+    "category": "Templates",
+    "website": "https://ui.aceternity.com",
+    "source": null
+  },
+  {
+    "name": "React Bits",
+    "category": "Motion",
+    "website": "https://reactbits.dev",
+    "source": "https://github.com/DavidHDev/react-bits"
+  },
+  {
+    "name": "Motion Primitives",
+    "category": "Motion",
+    "website": "https://motion-primitives.com",
+    "source": "https://github.com/ibelick/motion-primitives"
+  },
+  {
+    "name": "Cult UI",
+    "category": "Templates",
+    "website": "https://cult-ui.com",
+    "source": "https://github.com/nolly-studio/cult-ui"
+  },
+  {
+    "name": "affectUI",
+    "category": "AI interfaces",
+    "website": "https://affectui.com",
+    "source": null
+  }
+]
