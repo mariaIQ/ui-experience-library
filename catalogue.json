@@ -58,5 +58,13 @@
     "category": "AI interfaces",
     "website": "https://affectui.com",
     "source": null
+  },
+  {
+    "name": "Interactive Design Lab",
+    "category": "Motion",
+    "website": "https://stivens.io/",
+    "source": "https://github.com/mariaIQ/ui-experience-library/tree/main/interactive-design-lab",
+    "implementation": "Original local implementation; Stivens.io reference only",
+    "demo": "interactive-design-lab/index.html"
   }
 ]

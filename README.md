@@ -69,3 +69,7 @@ These are reference commands, not cloned or bundled dependencies. Verify upstrea
 - Verify attribution, redistribution terms and dependencies.
 
 See [AGENTS.md](AGENTS.md) and [catalogue.json](catalogue.json).
+
+## Interactive Design Lab
+
+[Original runnable experiments](interactive-design-lab/README.md) · [Demo source](interactive-design-lab/index.html). Inspired by the Stivens.io comparison interaction; not a clone of its proprietary source. Includes comparison, microinteractions and disclosure.
